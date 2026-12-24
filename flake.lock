@@ -709,6 +709,26 @@
         "type": "github"
       }
     },
+    "recompLauncher": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798133507,
+        "narHash": "sha256-QH7CwIJyXvkmdXXu6bk7a83EP05BdAXPbGzv3+uiiU0=",
+        "owner": "elripalda",
+        "repo": "RecompLauncher",
+        "rev": "4ac75d21ea17b0f0e0ac9c218d60c28595132f49",
+        "type": "github"
+      },
+      "original": {
+        "owner": "elripalda",
+        "repo": "RecompLauncher",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "doom-emacs": "doom-emacs",
@@ -726,6 +746,7 @@
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs_2",
         "pi": "pi",
+        "recompLauncher": "recompLauncher",
         "sops-nix": "sops-nix"
       }
     },
